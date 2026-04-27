@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BigChange × D A Thomas Property Services — Proposal</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+:root{--bc-dark:#1a1f36;--bc-blue:#0066FF;--bc-blue-light:#3d8bfd;--bc-cyan:#00C2CB;--bc-green:#00C853;--bc-orange:#FF6D00;--bc-red:#FF3D57;--bc-white:#fff;--bc-gray-50:#f7f8fc;--bc-gray-100:#eef0f6;--bc-gray-200:#d8dce8;--bc-gray-400:#9298b0;--bc-gray-600:#5c6180;--bc-gray-800:#2d3250;--bc-radius:16px;--bc-shadow:0 4px 24px rgba(0,0,0,.06);--bc-shadow-lg:0 12px 48px rgba(0,0,0,.1)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bc-gray-50);color:var(--bc-gray-800);line-height:1.65;-webkit-font-smoothing:antialiased}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.88);backdrop-filter:blur(20px);border-bottom:1px solid var(--bc-gray-100);transition:box-shadow .3s}.nav.scrolled{box-shadow:0 2px 20px rgba(0,0,0,.06)}.nav-inner{max-width:1140px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between}.nav-logo img{height:32px}.nav-links{display:flex;gap:28px}.nav-links a{font-size:13px;font-weight:600;color:var(--bc-gray-600);text-decoration:none;transition:color .2s}.nav-links a:hover{color:var(--bc-blue)}
+.hero{position:relative;min-height:520px;background:linear-gradient(135deg,var(--bc-dark) 0%,#0d1b3e 40%,#0a2e5c 100%);display:flex;align-items:center;justify-content:center;padding:140px 32px 80px;overflow:hidden}.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 20% 80%,rgba(0,194,203,.15) 0%,transparent 50%),radial-gradient(circle at 80% 20%,rgba(0,102,255,.12) 0%,transparent 50%)}.hero-grid{position:absolute;inset:0;opacity:.04;background-image:linear-gradient(rgba(255,255,255,.3) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.3) 1px,transparent 1px);background-size:60px 60px}.hero-content{position:relative;z-index:2;max-width:780px;text-align:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(0,194,203,.12);border:1px solid rgba(0,194,203,.25);border-radius:50px;padding:6px 18px;font-size:12px;font-weight:600;color:var(--bc-cyan);letter-spacing:.06em;text-transform:uppercase;margin-bottom:28px;animation:fadeInDown .6s ease-out}.hero-badge::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--bc-cyan);animation:pulse-dot 2s infinite}@keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-family:'DM Serif Display',serif;font-size:clamp(36px,5vw,56px);font-weight:400;color:var(--bc-white);line-height:1.15;margin-bottom:20px;animation:fadeInUp .7s ease-out .1s both}.hero h1 span{background:linear-gradient(135deg,var(--bc-cyan),var(--bc-blue-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent}.hero p{font-size:17px;color:rgba(255,255,255,.6);max-width:580px;margin:0 auto 36px;animation:fadeInUp .7s ease-out .25s both}
+.hero-stat-row{display:flex;justify-content:center;gap:48px;animation:fadeInUp .7s ease-out .4s both}.hero-stat{text-align:center}.hero-stat .num{font-size:32px;font-weight:800;color:var(--bc-white)}.hero-stat .num em{font-style:normal;background:linear-gradient(135deg,var(--bc-cyan),var(--bc-green));-webkit-background-clip:text;-webkit-text-fill-color:transparent}.hero-stat .lbl{font-size:12px;font-weight:500;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.08em;margin-top:4px}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}@keyframes fadeInDown{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}
+.section{max-width:1140px;margin:0 auto;padding:80px 32px}.section-tag{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bc-blue);margin-bottom:12px}.section-tag::before{content:'';width:20px;height:2px;background:linear-gradient(90deg,var(--bc-blue),var(--bc-cyan));border-radius:2px}.section h2{font-family:'DM Serif Display',serif;font-size:clamp(28px,3.5vw,40px);font-weight:400;color:var(--bc-dark);line-height:1.2;margin-bottom:16px}.section .subtitle{font-size:16px;color:var(--bc-gray-600);max-width:640px;margin-bottom:48px}
+.exec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}.exec-card{background:var(--bc-white);border-radius:var(--bc-radius);padding:32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);transition:transform .3s,box-shadow .3s}.exec-card:hover{transform:translateY(-4px);box-shadow:var(--bc-shadow-lg)}.exec-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:20px}.exec-icon.blue{background:rgba(0,102,255,.08)}.exec-icon.cyan{background:rgba(0,194,203,.08)}.exec-icon.green{background:rgba(0,200,83,.08)}.exec-card h3{font-size:17px;font-weight:700;color:var(--bc-dark);margin-bottom:10px}.exec-card p{font-size:14px;color:var(--bc-gray-600)}
+.table-wrap{background:var(--bc-white);border-radius:var(--bc-radius);border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);overflow:hidden}.comp-table{width:100%;border-collapse:collapse}.comp-table thead th{padding:18px 24px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-align:left}.comp-table thead th:first-child{color:var(--bc-gray-400);background:var(--bc-gray-50)}.comp-table thead th:nth-child(2){color:var(--bc-red);background:rgba(255,61,87,.04)}.comp-table thead th:nth-child(3){color:var(--bc-green);background:rgba(0,200,83,.04)}.comp-table tbody td{padding:18px 24px;font-size:14px;border-top:1px solid var(--bc-gray-100);vertical-align:top}.comp-table tbody td:first-child{font-weight:600;color:var(--bc-dark);background:var(--bc-gray-50);width:180px}.comp-table tbody td:nth-child(2){color:var(--bc-gray-600);background:rgba(255,61,87,.015)}.comp-table tbody td:nth-child(3){color:var(--bc-gray-800);background:rgba(0,200,83,.015)}.tag-bad{display:inline-block;background:rgba(255,61,87,.08);color:var(--bc-red);font-size:11px;font-weight:600;padding:2px 8px;border-radius:4px;margin-right:4px}.tag-good{display:inline-block;background:rgba(0,200,83,.08);color:var(--bc-green);font-size:11px;font-weight:600;padding:2px 8px;border-radius:4px;margin-right:4px}
+.impact-banner{background:linear-gradient(135deg,var(--bc-dark) 0%,#0d1b3e 100%);border-radius:var(--bc-radius);padding:56px 48px;color:var(--bc-white);position:relative;overflow:hidden}.impact-banner::before{content:'';position:absolute;top:-50%;right:-20%;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(0,194,203,.1) 0%,transparent 70%)}.impact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px;position:relative;z-index:2}.impact-item h4{font-size:13px;font-weight:600;color:var(--bc-cyan);text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}.impact-item p{font-size:14px;color:rgba(255,255,255,.65);line-height:1.7}.impact-item .big-num{font-size:44px;font-weight:800;background:linear-gradient(135deg,var(--bc-cyan),var(--bc-green));-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1;margin-bottom:8px}
+.roi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}.roi-card{background:var(--bc-white);border-radius:var(--bc-radius);padding:32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);text-align:center;transition:transform .3s}.roi-card:hover{transform:translateY(-4px)}.roi-value{font-size:40px;font-weight:800;margin-bottom:4px}.roi-value.blue{color:var(--bc-blue)}.roi-value.cyan{color:var(--bc-cyan)}.roi-value.green{color:var(--bc-green)}.roi-value.orange{color:var(--bc-orange)}.roi-label{font-size:14px;font-weight:600;color:var(--bc-dark);margin-bottom:8px}.roi-desc{font-size:13px;color:var(--bc-gray-400);line-height:1.5}
+.contact-section{background:linear-gradient(135deg,var(--bc-dark),#0d1b3e);border-radius:var(--bc-radius);padding:48px;display:flex;align-items:center;gap:40px;color:#fff}.contact-avatar{width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,var(--bc-blue),var(--bc-cyan));display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;color:#fff;flex-shrink:0}.contact-info h3{font-size:22px;font-weight:700;margin-bottom:4px}.contact-role{font-size:14px;color:var(--bc-cyan);font-weight:600;margin-bottom:12px}.contact-details{display:flex;gap:24px;flex-wrap:wrap}.contact-details span{font-size:13px;color:rgba(255,255,255,.6)}.contact-details a{color:rgba(255,255,255,.8);text-decoration:none}.contact-details a:hover{color:var(--bc-cyan)}
+.footer{text-align:center;padding:40px 32px;font-size:12px;color:var(--bc-gray-400)}
+@media(max-width:768px){.nav-links{display:none}.hero{padding:120px 24px 60px}.hero-stat-row{gap:24px;flex-wrap:wrap}.section{padding:48px 20px}.impact-banner{padding:36px 24px}.comp-table thead th,.comp-table tbody td{padding:12px 14px}.contact-section{flex-direction:column;text-align:center;padding:36px 24px}.contact-details{justify-content:center}}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease-out,transform .7s ease-out}.reveal.visible{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav"><div class="nav-inner"><div class="nav-logo"><img src="https://www.martinport.com/wp-content/uploads/2022/05/bigchange-logo.webp" alt="BigChange"/></div><div class="nav-links"><a href="#summary">Summary</a><a href="#comparison">Comparison</a><a href="#impact">Impact</a><a href="#roi">ROI</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Tailored Proposal</div>
+    <h1>Transforming <span>D A Thomas Property Services</span> with BigChange</h1>
+    <p>Replace Parim, Google Sheets, paper tick sheets, and disconnected trackers with one platform — built for your grounds maintenance teams, your cleaning operatives, and your growth into contract works.</p>
+    <div class="hero-stat-row">
+      <div class="hero-stat"><div class="num"><em>1</em></div><div class="lbl">Platform for Everything</div></div>
+      <div class="hero-stat"><div class="num"><em>100%</em></div><div class="lbl">Proof of Work</div></div>
+      <div class="hero-stat"><div class="num"><em>7 days</em></div><div class="lbl">A Week Coverage</div></div>
+    </div>
+  </div>
+</header>
+
+<section class="section" id="summary">
+  <div class="reveal">
+    <div class="section-tag">Executive Summary</div>
+    <h2>One system for cleaning, grounds maintenance, and contract works</h2>
+    <p class="subtitle">Alan, Luke, James and Dan — you're running three work streams across multiple sites 7 days a week, but you're doing it across Parim, Google Sheets, paper tick sheets and disconnected GPS trackers. BigChange brings it all together and gives you room to grow.</p>
+  </div>
+  <div class="exec-grid">
+    <div class="exec-card reveal">
+      <div class="exec-icon blue">📸</div>
+      <h3>Before & After Proof on Every Job</h3>
+      <p>Your grounds maintenance team arrives, takes before photos, completes the work, takes after photos — all time, date and GPS stamped. No more "it didn't need cutting" disputes. No more lost paper tick sheets. Full proof of every visit, every site.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div class="exec-icon cyan">📅</div>
+      <h3>Recurring Schedules That Flex</h3>
+      <p>Set Screwfix HQ as a weekly visit, National Trust sites as fortnightly, retirement residences as four-weekly. When a bank holiday lands on Monday, just drag and drop to Tuesday. Recurring jobs that adapt to real life — not rigid paper rotas.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div class="exec-icon green">🔍</div>
+      <h3>Everyone on the Same Page</h3>
+      <p>Dan flagged this as critical — sometimes one person knows what's going on and the other gets brought in cold. BigChange gives Alan and Luke a single source of truth: every job, every note, every attachment, visible to everyone in real time.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE HEARD -->
+<section class="section">
+  <div class="reveal">
+    <div class="section-tag">What We Heard</div>
+    <h2>The problems you're living with today</h2>
+    <p class="subtitle">Straight from our conversation — and how BigChange solves each one.</p>
+  </div>
+  <div style="display:grid;gap:20px;" class="reveal">
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"Parim is only there for scheduling. We pay a lot of money for it, and I don't feel we're getting value. It doesn't allow us to get any sign-off on what's been done. All it's being used for is rotas."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange fixes it</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">BigChange replaces Parim entirely. Scheduling, job sign-off, before/after photos, worksheets, timesheets, invoicing, tracking — all in one. You're not paying for a system that only does rotas.</p></div>
+    </div>
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"We've got tick sheets on each site as evidence the jobs have been done each day. They get forgotten, they get lost. We need daily tasks, weekly tasks, and a record of who did what."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange fixes it</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Digital job cards for every visit. Daily tasks, weekly extras — all defined per job type. Engineers can't close a job without completing the mandatory worksheet. Every tick, every photo, every signature logged and stored permanently.</p></div>
+    </div>
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"Sometimes one person knows what's going on and the other gets brought in and it's a bit of a 'what's going on?' — we need both Alan and Luke working from the same system."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange fixes it</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">One cloud-based system that everyone works from. Notes tagged to specific people with email notifications. Internal comms against customers and jobs — not buried in WhatsApp groups and email threads. Full visibility for Alan, Luke, and anyone else who needs it.</p></div>
+    </div>
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"We've got a gardening specification for each site. The guys need to know what they're doing, and if a house manager asks them to do something extra, they need to check the spec — but right now that means three phone calls."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange fixes it</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Site-specific attachments — specs, RAMS, plans — stored against the site and accessible on the team's device. You can even force them to view the spec before they start a job. Ad-hoc requests added as job notes that appear on-screen when they clock on.</p></div>
+    </div>
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"We need to produce asset lists and maintenance records for Safe Contractor and Construction Line — about 20–30 tools. We also need to track waste transfer notes when we take garden waste away."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange fixes it</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Asset management built in — track tools, equipment, maintenance records, and which assets were used on which job. Waste transfer notes can be completed on-device and emailed as PDFs directly from the system. All audit-ready for Safe Contractor.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON TABLE -->
+<section class="section" id="comparison">
+  <div class="reveal">
+    <div class="section-tag">Key Benefits</div>
+    <h2>Your current process vs. BigChange</h2>
+    <p class="subtitle">A side-by-side view of where you are today and where BigChange takes you.</p>
+  </div>
+  <div class="table-wrap reveal">
+    <table class="comp-table">
+      <thead><tr><th>Category</th><th>⚠️ Current Process</th><th>✅ With BigChange</th></tr></thead>
+      <tbody>
+        <tr><td>Scheduling</td><td><span class="tag-bad">Parim + Sheets</span> Parim for cleaning rotas only. Google Sheets for grounds maintenance. No joined-up view across both services</td><td><span class="tag-good">All-in-One</span> One schedule for everything. Cleaning views, grounds maintenance views, or both side-by-side. Recurring jobs with drag & drop flexibility for bank holidays and weather</td></tr>
+        <tr><td>Proof of Work</td><td><span class="tag-bad">Paper</span> Paper tick sheets that get forgotten and lost. No photos, no GPS proof, no digital record of what was done</td><td><span class="tag-good">Digital</span> Before/after photos with time, date and GPS stamps. Mandatory worksheets per job type. Customer signatures on-device. Full audit trail</td></tr>
+        <tr><td>Timesheets</td><td><span class="tag-bad">Manual</span> Submitted on the 20th of the month. No way to verify if someone actually arrived on time or where they were</td><td><span class="tag-good">Automatic</span> Start work / end work on the app. Forced before first job. Reconciled against vehicle tracking. No more disputes about start times</td></tr>
+        <tr><td>Vehicle Tracking</td><td><span class="tag-bad">GPS Live</span> OBD units not connected to jobs or scheduling. Separate login to check location. No travel cost data</td><td><span class="tag-good">Hardwired</span> Hardwired trackers included free. Connected to scheduling, travel costs per job, ETA alerts to customers, and timesheet reconciliation</td></tr>
+        <tr><td>Quoting & Invoicing</td><td><span class="tag-bad">Disconnected</span> Price on-site, come back, type into Sage. Nothing joined up between the quote, the job, and the invoice</td><td><span class="tag-good">Connected</span> Quote → Job → Invoice in one flow. Pre-defined item sets. Automated quote follow-up. Sage integration for financials. Payment reminders and links</td></tr>
+        <tr><td>Communication</td><td><span class="tag-bad">WhatsApp</span> Multiple WhatsApp groups and email chains. Knowledge lives in people's chat history. If someone's off, context is lost</td><td><span class="tag-good">Centralised</span> Notes against customers, jobs and staff — tagged, timestamped, with email notifications. Everyone sees the same information. Nothing buried in WhatsApp</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section class="section" id="impact">
+  <div class="reveal">
+    <div class="section-tag">Transformation Impact</div>
+    <h2>How BigChange transforms D A Thomas day-to-day</h2>
+    <p class="subtitle">Across cleaning, grounds maintenance, and contract works — everything connected.</p>
+  </div>
+  <div class="impact-banner reveal">
+    <div class="impact-grid">
+      <div class="impact-item"><div class="big-num">100%</div><h4>Proof of Every Visit</h4><p>Before/after photos, GPS stamps, signed worksheets. No more lost tick sheets. No more "you didn't cut the lawn" disputes with clients.</p></div>
+      <div class="impact-item"><div class="big-num">1</div><h4>Single Source of Truth</h4><p>Alan and Luke both see the same schedule, the same jobs, the same notes. No more "what's going on?" when one person's been out of the loop.</p></div>
+      <div class="impact-item"><div class="big-num">0</div><h4>Wasted Phone Calls</h4><p>Site specs on-device. Geofenced locations. Ad-hoc customer requests visible on the job. Teams self-serve instead of calling the office.</p></div>
+      <div class="impact-item"><div class="big-num">∞</div><h4>Room to Grow</h4><p>You're looking to expand grounds maintenance and contract works. BigChange scales with you — add services, add people, add subcontractors. No system change needed.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ROI -->
+<section class="section" id="roi">
+  <div class="reveal">
+    <div class="section-tag">ROI Snapshot</div>
+    <h2>The real value for D A Thomas</h2>
+    <p class="subtitle">Based on your current operation — 7-day coverage, multiple service lines, and the time being spent on disconnected systems.</p>
+  </div>
+  <div class="roi-grid">
+    <div class="roi-card reveal"><div class="roi-value blue">£0</div><div class="roi-label">Parim Cost Eliminated</div><div class="roi-desc">You said you're paying a lot for Parim and not getting value. BigChange replaces it completely — scheduling, sign-off, timesheets, and much more</div></div>
+    <div class="roi-card reveal"><div class="roi-value cyan">Real-Time</div><div class="roi-label">Job Costing Visibility</div><div class="roi-desc">You said you don't drill down to know if you're making money on every job. BigChange calculates labour, travel and material costs automatically — so you can see which sites are profitable and which need repricing</div></div>
+    <div class="roi-card reveal"><div class="roi-value green">100%</div><div class="roi-label">Compliance Ready</div><div class="roi-desc">Asset lists, maintenance records, waste transfer notes, risk assessments — all logged digitally. Ready for Safe Contractor and Construction Line audits at the click of a button</div></div>
+    <div class="roi-card reveal"><div class="roi-value orange">Future Proof</div><div class="roi-label">Grow Without Changing System</div><div class="roi-desc">Expanding into more contract works and grounds maintenance? BigChange handles subcontractors on a pay-per-job basis, recurring schedules, quoting, and multi-service management — all from one platform</div></div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section" id="pricing" style="padding-bottom:40px;">
+  <div class="reveal">
+    <div class="section-tag">Commercial Proposal</div>
+    <h2>Your quotation</h2>
+    <p class="subtitle">Everything you need to review, sign and get started — all in one place.</p>
+  </div>
+  <div style="background:linear-gradient(135deg,rgba(0,200,83,.06),rgba(0,194,203,.06));border:1px solid rgba(0,200,83,.2);border-radius:var(--bc-radius);padding:28px 32px;margin-bottom:28px;max-width:680px;" class="reveal">
+    <div style="font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--bc-green);margin-bottom:10px;">April Offer</div>
+    <p style="font-size:15px;font-weight:600;color:var(--bc-dark);margin-bottom:8px;">We've put together a reduced price based on signing this month.</p>
+    <p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;">This includes <strong>free Sage 50 integration</strong> and <strong>reduced onboarding costs</strong> — both built into the quote below. These terms are available for April sign-offs only.</p>
+  </div>
+
+  <div class="reveal" style="max-width:480px;">
+    <a href="https://landing.bigchange.com/k2QyvOkdt29ELn8YhLND" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:12px;background:linear-gradient(135deg,var(--bc-blue),#0050cc);color:#fff;text-decoration:none;padding:18px 28px;border-radius:12px;font-size:15px;font-weight:700;box-shadow:0 4px 20px rgba(0,102,255,.25);transition:transform .2s,box-shadow .2s;" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 8px 32px rgba(0,102,255,.35)'" onmouseout="this.style.transform='';this.style.boxShadow='0 4px 20px rgba(0,102,255,.25)'">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+      BigChange Update Quotation
+    </a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact" style="padding-top:40px;">
+  <div class="reveal">
+    <div class="section-tag">Your Account Team</div>
+    <h2>What happens next</h2>
+    <p class="subtitle">Once signed, we'll arrange the initial scoping call with your onboarding manager to get everything set up.</p>
+  </div>
+  <div class="contact-section reveal">
+    <div class="contact-avatar">MF</div>
+    <div class="contact-info">
+      <h3>Matthew Fryer</h3>
+      <div class="contact-role">Account Executive — BigChange</div>
+      <div class="contact-details">
+        <span>📧 <a href="mailto:matthew.fryer@bigchange.com">matthew.fryer@bigchange.com</a></span>
+        <span>📞 <a href="tel:+447951081056">07951 081 056</a></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="footer"><img src="https://www.martinport.com/wp-content/uploads/2022/05/bigchange-logo.webp" alt="BigChange" style="height:24px;opacity:.4;margin-bottom:12px;"/><br>This proposal was prepared exclusively for D A Thomas Property Services. Confidential.</div>
+
+<script>
+const observer=new IntersectionObserver(e=>{e.forEach((e,i)=>{e.isIntersecting&&(setTimeout(()=>e.target.classList.add('visible'),i*80),observer.unobserve(e.target))})},{threshold:.15});document.querySelectorAll('.reveal').forEach(e=>observer.observe(e));
+window.addEventListener('scroll',()=>{document.getElementById('nav').classList.toggle('scrolled',window.scrollY>20)});
+</script>
+</body>
+</html>
